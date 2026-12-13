@@ -6,7 +6,7 @@
 //! **dual-prime** motion compensation (§7.6.3.6 / §7.6.7.4) inside P
 //! frame pictures — the encoder-side mirror of the decode paths
 //! [`crate::reconstruct_field_based_macroblock`] /
-//! [`crate::reconstruct_frame_dual_prime_macroblock`] drive.
+//! `crate::reconstruct_frame_dual_prime_macroblock` drive.
 //!
 //! ## Syntax emitted (§6.2.5)
 //!
@@ -48,7 +48,7 @@
 //! Every macroblock is reconstructed by the **decode-side §7.6
 //! drivers** ([`crate::reconstruct_inter_macroblock`] /
 //! [`crate::reconstruct_field_based_macroblock`] /
-//! [`crate::reconstruct_frame_dual_prime_macroblock`]) fed with the
+//! `crate::reconstruct_frame_dual_prime_macroblock`) fed with the
 //! encoder's quantised-residual `f_pel` blocks, so the reference frames
 //! the encoder carries forward are the decoder's exact
 //! reconstructions.

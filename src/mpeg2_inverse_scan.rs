@@ -17,7 +17,7 @@
 //!   identical, cell-for-cell, to the MPEG-1 §2.4.4.1 `scan[m][n]`
 //!   matrix already encoded in [`crate::block_dc::SCAN`]; we
 //!   intentionally do not re-encode the bytes here — the table is
-//!   re-exported from [`block_dc`] and a unit test in
+//!   re-exported from `block_dc` and a unit test in
 //!   `tests/mpeg2_inverse_scan_synthetic.rs` asserts the equality so
 //!   any future drift on one side trips a regression immediately.
 //!

@@ -21,8 +21,7 @@
 //! ```
 //!
 //! where `<dir>` is `forward` or `backward`, the residual width comes
-//! from `<dir>_r_size = <dir>_f_code - 1`, and `<dir>_f = 1 <<
-//! <dir>_r_size` (§2.4.4.2 / §2.4.4.3). MPEG-1's `forward_f_code` /
+//! from `<dir>_r_size = <dir>_f_code - 1`, and `<dir>_f = 1 << <dir>_r_size` (§2.4.4.2 / §2.4.4.3). MPEG-1's `forward_f_code` /
 //! `backward_f_code` are constrained to `1..=7` (§2.4.3.4: "An unsigned
 //! integer taking values 1 through 7. The value zero is forbidden.").
 //!
@@ -87,8 +86,7 @@ pub struct Mpeg1MotionVector {
     /// (`-16..=16`).
     pub horizontal_code: i8,
     /// `motion_horizontal_<dir>_r` — `Some(r)` when `<dir>_f != 1 &&
-    /// horizontal_code != 0`, else `None`. Width is `<dir>_r_size =
-    /// <dir>_f_code - 1` bits (range `1..=6` since `f_code ∈ 1..=7`).
+    /// horizontal_code != 0`, else `None`. Width is `<dir>_r_size = <dir>_f_code - 1` bits (range `1..=6` since `f_code ∈ 1..=7`).
     pub horizontal_r: Option<u8>,
     /// `motion_vertical_<dir>_code` decoded against Table B.4
     /// (`-16..=16`).

@@ -6,7 +6,7 @@
 //! the §7.2.1 reset semantics derived from `intra_dc_precision`
 //! (Table 7-2).
 //!
-//! This module is the MPEG-2 sibling of the MPEG-1 [`block_dc`]
+//! This module is the MPEG-2 sibling of the MPEG-1 `block_dc`
 //! module (the MPEG-1 form lives in `block_dc::DcCoefficient` and
 //! reads Tables B.5a / B.5b). The two stream types diverge in three
 //! places:
@@ -32,8 +32,8 @@
 //!
 //! All spec citations refer to **ISO/IEC 13818-2:1995** (ITU-T H.262).
 //! The §7.2.1 reconstruction is exercised together with the §7.2.2
-//! walker ([`mpeg2_dct_coeff`]) and the §7.3 inverse scan
-//! ([`mpeg2_inverse_scan`]) to build a complete `QF[v][u]` block from
+//! walker (`mpeg2_dct_coeff`) and the §7.3 inverse scan
+//! (`mpeg2_inverse_scan`) to build a complete `QF[v][u]` block from
 //! the bitstream.
 
 // The VLC constants in Tables B-12 / B-13 are short (2..=11 bits)
@@ -420,7 +420,7 @@ pub fn dc_pred_reset_value(intra_dc_precision: u8) -> Result<i32> {
 /// Maximum legal `QFS[0]` for a given `intra_dc_precision` per the
 /// §7.2.1 bitstream constraint:
 ///
-/// > It is a requirement of the bitstream that QFS[0] shall lie in
+/// > It is a requirement of the bitstream that `QFS[0]` shall lie in
 /// > the range `0 to ((2^(8 + intra_dc_precision)) - 1)`.
 ///
 /// For `intra_dc_precision ∈ {0,1,2,3}` that is `{255, 511, 1023,
@@ -453,7 +453,7 @@ pub fn qfs_zero_max(intra_dc_precision: u8) -> Result<i32> {
 /// * whenever a macroblock is skipped (i.e.
 ///   `macroblock_address_increment > 1`)
 ///
-/// Each call to [`Self::decode`] for a block in an intra macroblock
+/// Each call to `Self::decode` for a block in an intra macroblock
 /// reads a fresh `(dct_dc_size, dc_dct_differential)` pair from the
 /// stream, adds `dct_diff` to the per-component predictor, asserts
 /// the §7.2.1 `[0, qfs_zero_max(p)]` range constraint on the

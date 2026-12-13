@@ -30,7 +30,7 @@
 //! `sequence_display_extension()` (between the first `sequence_header()`
 //! and the first `picture_header()`) pins the required presence and the
 //! required value for every subsequent sequence header. After the
-//! presence is pinned, [`Self::on_sequence_header_window`] checks the
+//! presence is pinned, [`SequenceDisplayOrderDriver::on_sequence_header_window`] checks the
 //! next window's `Option<SequenceDisplayExtension>` against the pinned
 //! requirement: a missing extension where one is required is a §6.3.5
 //! violation; a present extension where none is permitted is a §6.3.5
@@ -43,10 +43,10 @@
 //! occur unless a `sequence_display_extension()` followed the previous
 //! `sequence_header()`"*. The driver tracks whether the most recent
 //! `sequence_header()` was followed by a `sequence_display_extension()`
-//! and answers [`Self::picture_display_extension_permitted`] for the
+//! and answers [`SequenceDisplayOrderDriver::picture_display_extension_permitted`] for the
 //! current sequence. A caller that decodes a
 //! `picture_display_extension()` while this returns `false` has a
-//! §6.3.12 ordering violation; [`Self::check_picture_display_extension`]
+//! §6.3.12 ordering violation; [`SequenceDisplayOrderDriver::check_picture_display_extension`]
 //! folds the answer into a `Result` for callers that want the
 //! [`crate::Error::InvalidBitstream`] directly.
 //!

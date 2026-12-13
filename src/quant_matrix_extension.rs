@@ -39,7 +39,7 @@
 //!   loaded with a different matrix later in the same extension —
 //!   the §6.3.11 ordering puts the chroma-load flags *after* the
 //!   luminance-load flags so the spec wording is naturally
-//!   compositional). [`QuantiserMatrixState::apply_extension`]
+//!   compositional). `QuantiserMatrixState::apply_extension`
 //!   implements that ordering: luminance assignment first, then
 //!   optional chrominance override.
 //!

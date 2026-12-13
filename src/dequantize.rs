@@ -387,7 +387,7 @@ pub fn finalise_intra_macroblock(predictors: &mut IntraDcPredictors, macroblock_
 ///   is no `dct_dc_*_past` chain for non-intra blocks. `dct_zz[0]`
 ///   goes through the same per-coefficient arithmetic as every
 ///   other element.
-/// * A final zeroing pass: *"if ( dct_zz[i] == 0 ) dct_recon[m][n]
+/// * A final zeroing pass: *"if ( `dct_zz[i]` == 0 ) `dct_recon[m][n]`
 ///   = 0 ;"* — this forces a zero coefficient through to zero even
 ///   if the `+ Sign(0) = 0` arithmetic and the mismatch-prevention
 ///   rule produced a non-zero `dct_recon[m][n]`. The spec lists

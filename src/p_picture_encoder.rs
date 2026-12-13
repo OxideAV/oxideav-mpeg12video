@@ -32,7 +32,7 @@
 //! 5. **Reconstruction** — the encoder inverse-quantises + IDCTs each
 //!    coded block and writes `Saturate(residual + prediction)` into the
 //!    reconstructed frame, matching the decoder's
-//!    [`crate::inter_reconstruction::write_inter_block`] arithmetic.
+//!    `crate::inter_reconstruction::write_inter_block` arithmetic.
 //!
 //! Motion vectors are differentially coded against the §7.6.3.4 PMV,
 //! which resets at slice start and is updated to each coded vector

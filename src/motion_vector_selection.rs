@@ -48,7 +48,7 @@
 //!   predictions of §7.6.3.6. The opposite-parity prediction uses the
 //!   derived `vector'[2][0]` / `vector'[3][0]` (the `*` / `†`
 //!   table footnotes: *"not present in the bitstream … derived from
-//!   vector'[0][0][1:0] as described in 7.6.3.6"*).
+//!   `vector'[0][0][1:0]` as described in 7.6.3.6"*).
 //!
 //! ## Block geometry
 //!
@@ -96,7 +96,7 @@ pub enum ReferenceTarget {
     /// The dual-prime opposite-parity prediction (§7.6.3.6). The
     /// vector is the **derived** `vector'[2][0][1:0]` (field picture)
     /// or `vector'[2][0]` / `vector'[3][0]` (frame picture) — *"not
-    /// present in the bitstream … derived from vector'[0][0][1:0]"*.
+    /// present in the bitstream … derived from `vector'[0][0][1:0]`"*.
     DualPrimeOppositeParity(FieldParity),
 }
 

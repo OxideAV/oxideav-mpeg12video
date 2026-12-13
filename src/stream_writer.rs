@@ -361,7 +361,7 @@ pub fn write_picture_coding_extension(bw: &mut BitWriter, p: &PictureCodingExten
 /// (§6.3.11).
 ///
 /// # Panics
-/// Debug-asserts that `structure` is not [`PictureStructure::Frame`]
+/// Debug-asserts that `structure` is not `PictureStructure::Frame`
 /// (use [`write_picture_coding_extension`] for frame pictures).
 pub fn write_field_picture_coding_extension(
     bw: &mut BitWriter,

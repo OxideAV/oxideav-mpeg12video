@@ -12,7 +12,7 @@
 //! `picture_spatial_scalable_extension()` naming the lower-layer frame
 //! (`lower_layer_temporal_reference`, §7.7.3.1) whose reconstruction
 //! is resampled onto the enhancement grid by the §7.7.3 process
-//! ([`crate::spatial_prediction_picture`]: Table 7-16 parameters from
+//! (`crate::spatial_prediction_picture`: Table 7-16 parameters from
 //! the `sequence_scalable_extension()`, Table 7-15 case selection,
 //! the §7.7.3.4 – §7.7.3.7 resampling chain) into `spat_pred_pic`.
 //! Macroblocks use Tables B-5 / B-6 / B-7 and the

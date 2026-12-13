@@ -168,7 +168,7 @@ pub struct DerivedDualPrimeVector {
 ///
 /// The spec lays the table out by `picture_structure` row:
 ///
-/// | picture_structure  | top_field_first | m[1][0] | m[0][1] |
+/// | picture_structure  | top_field_first | `m[1][0]` | `m[0][1]` |
 /// |--------------------|-----------------|---------|---------|
 /// | 11 (Frame)         | 1               | 1       | 3       |
 /// | 11 (Frame)         | 0               | 3       | 1       |
